@@ -1,0 +1,20 @@
+{
+  "name": "typesafe_carla",
+  "package": "typesafe-carla",
+  "version": "1.0.0",
+  "title": "مكتبة typesafe_carla للغة APL",
+  "description": "مكتبة typesafe_carla للغة APL. كلمات عربية للغة APL تلف حزمة typesafe_carla.",
+  "entry": "typesafe_carla_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "typesafe-carla"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "typesafe_carla"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-typesafe_carla"
+}
