@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة typesafe_carla للغة APL
 
 مكتبة typesafe_carla للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `typesafe_carla`.
